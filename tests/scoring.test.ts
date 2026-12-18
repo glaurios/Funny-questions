@@ -68,22 +68,22 @@ describe("scoring engine", () => {
 
 describe("result ranges", () => {
   const cases: Array<[number, string, boolean]> = [
-    [0, "Congratulations, you are not gay.", false],
-    [4, "Congratulations, you are not gay.", false],
-    [5, "A tiny sparkle showed up, then immediately asked to leave.", false],
-    [9, "A tiny sparkle showed up, then immediately asked to leave.", false],
-    [10, "Hmm, maybe you might not be gay.", false],
-    [19, "Hmm, maybe you might not be gay.", false],
-    [20, "You need to do more exercise.", false],
-    [29, "You need to do more exercise.", false],
-    [30, "Mm, okay, not bad, but it doesn't mean you're straight tho.", false],
-    [39, "Mm, okay, not bad, but it doesn't mean you're straight tho.", false],
-    [40, "Still needs more testosterone.", false],
-    [49, "Still needs more testosterone.", false],
-    [50, "You're now under gay supervision.", false],
-    [95, "You're now under gay supervision.", false],
-    [96, "WHY ARE YOU GAY? 😭💀", true],
-    [100, "WHY ARE YOU GAY? 😭💀", true],
+    [0, "Your schedule has a strong rest-and-snack policy.", false],
+    [4, "Your schedule has a strong rest-and-snack policy.", false],
+    [5, "A tiny sparkle appeared, then played it cool.", false],
+    [9, "A tiny sparkle appeared, then played it cool.", false],
+    [10, "You have lore. We just have not unlocked it yet.", false],
+    [19, "You have lore. We just have not unlocked it yet.", false],
+    [20, "You arrived prepared and somehow brought extra napkins.", false],
+    [29, "You arrived prepared and somehow brought extra napkins.", false],
+    [30, "You have notes. The notes have notes.", false],
+    [39, "You have notes. The notes have notes.", false],
+    [40, "There are at least three side quests happening here.", false],
+    [49, "There are at least three side quests happening here.", false],
+    [50, "The room has noticed you. The room has filed a report.", false],
+    [95, "The room has noticed you. The room has filed a report.", false],
+    [96, "The meter has requested a dramatic pause.", true],
+    [100, "The meter has requested a dramatic pause.", true],
   ];
 
   it.each(cases)(
